@@ -1,0 +1,10 @@
+# 公共依赖（两个脚本都需要）
+pandas>=1.0.0
+
+# check+modification.py 独有依赖
+requests>=2.25.0
+translators>=5.0.0
+
+
+一键安装：
+pip install pandas>=1.0.0 requests>=2.25.0 translators>=5.0.0
